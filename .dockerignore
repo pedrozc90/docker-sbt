@@ -9,5 +9,5 @@ LICENSE
 Dockerfile
 .dockerignore
 
-# scripts
-build.sh
+# development
+Makefile

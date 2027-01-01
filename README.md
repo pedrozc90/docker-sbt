@@ -31,6 +31,29 @@ RUN sbt compile
 CMD ["sbt", "run"]
 ```
 
+## Development
+
+```bash
+# list all commands
+make help
+
+# build the image and open a shell in it
+make build run
+```
+
+## Release
+
+Pushing a `v*` tag publishes the image to Docker Hub:
+
+```bash
+make release version=v1.1.1
+```
+
+The workflow needs two repository secrets, in **Settings > Secrets and variables > Actions**:
+
+-   `DOCKERHUB_USERNAME`: Docker Hub username
+-   `DOCKERHUB_TOKEN`: Docker Hub personal access token with **Read & Write**
+
 ## License
 
 Please, see [LICENSE](./LICENSE) file
