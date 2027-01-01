@@ -1,11 +1,12 @@
 # docker-sbt
 
-A minimal Java + Sbt image based on eclipse-temurin (ubuntu jammy)
+A minimal Java + Sbt image based on eclipse-temurin (ubuntu noble)
 
 ## Support
 
 -   sbt **0.13.15**
--   Java 8u482 (temurin)
+-   Java 8 (temurin)
+-   linux/amd64
 
 ## Usage
 

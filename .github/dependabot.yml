@@ -1,0 +1,16 @@
+version: 2
+
+updates:
+    - package-ecosystem: "docker"
+      directory: "/"
+      target-branch: "master"
+      schedule:
+          interval: "yearly"
+          timezone: "America/Sao_Paulo"
+      open-pull-requests-limit: 1
+      commit-message:
+          prefix: "[docker]"
+      # sbt 0.13.15 and play 2.3 need java 8
+      ignore:
+          - dependency-name: "*"
+            update-types: ["version-update:semver-major"]
